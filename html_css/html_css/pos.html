@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Position Property Example</title>
+<style>
+body {
+  height: 1000px;
+  background-color: #f5f6fa;
+}
+
+.box {
+  width: 150px;
+  height: 150px;
+  text-align: center;
+  color: white;
+  line-height: 150px;
+  font-weight: bold;
+}
+
+.static {
+  background-color: #e17055;
+  position: static;
+}
+
+.relative {
+  background-color: #6c5ce7;
+  position: relative;
+  top: 20px;
+  left: 30px;
+}
+
+.absolute {
+  background-color: #00cec9;
+  position: absolute;
+  top: 100px;
+  left: 200px;
+}
+
+.fixed {
+  background-color: #0984e3;
+  position: fixed;
+  top: 10px;
+  right: 10px;
+}
+
+.sticky {
+  background-color: #d63031;
+  position: sticky;
+  top: 0;
+}
+</style>
+</head>
+<body>
+  <div class="static">Static</div>
+  <div class="relative">Relative</div>
+  <div class="absolute">Absolute</div>
+  <div class="fixed">Fixed</div>
+  <div class="sticky">Sticky Header</div>
+  <p>Scroll down to see sticky and fixed in action...</p>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Effects in CSS</title>
+  <style>
+    /* General styles */
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      text-align: center;
+      background-color: #f9f9f9;
+      padding: 30px;
+    }
+
+    .effects {
+      padding: 40px;
+      margin: 30px auto;
+      width: 60%;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    hr {
+      width: 80%;
+      margin: 30px auto;
+      border: 1px solid #ddd;
+    }
+
+    /* ==================== (1) Hover Effect ==================== */
+    #hover {
+      background-color: bisque;
+    }
+
+    #hover input[type="text"] {
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      margin-right: 10px;
+    }
+
+    #hover input[type="submit"] {
+      padding: 10px 20px;
+      background-color: coral;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.8s ease, transform 0.7s ease;
+    }
+
+    /* Hover Effect */
+    #hover input[type="submit"]:hover {
+      background-color: rgb(255, 94, 0);
+      transform: scale(1.1);
+    }
+
+    /* ==================== (2) Transition Effect ==================== */
+    #transition {
+      background-color: rgb(121, 127, 214);
+      color: white;
+    }
+
+    #transition .box {
+      width: 100px;
+      height: 100px;
+      background-color: white;
+      margin: 20px auto;
+      border-radius: 10px;
+      transition: transform 0.6s ease, background-color 0.6s ease;
+    }
+
+    /* Transition Effect */
+    #transition .box:hover {
+      transform: rotate(45deg) scale(1.3);
+      background-color: gold;
+    }
+
+    /* ==================== (3) Pop-up Effect ==================== */
+    #pop-up {
+      background-color: aquamarine;
+      position: relative;
+      padding: 50px;
+    }
+
+    .image-container {
+      position: relative;
+      width: 200px;
+      margin: auto;
+    }
+
+    .image-container img {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .image-container:hover img {
+      transform: scale(1.05);
+    }
+
+    .popup-button {
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: #ff6b6b;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      padding: 8px 16px;
+      cursor: pointer;
+      opacity: 0;
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+
+    .image-container:hover .popup-button {
+      opacity: 1;
+      transform: translate(-50%, -10px);
+    }
+  </style>
+</head>
+<body>
+  <!-- ==================== Hover Effect ==================== -->
+  <div class="effects" id="hover">
+    <h2>Hover Effect</h2>
+    <form>
+      <input type="text" placeholder="Enter your name">
+      <input type="submit" value="Submit">
+    </form>
+    <p>Hover over the <b>Submit</b> button to see the effect!</p>
+  </div>
+
+  <hr>
+
+  <!-- ==================== Transition Effect ==================== -->
+  <div class="effects" id="transition">
+    <h2>Transition Effect</h2>
+    <div class="box"></div>
+    <p>Hover over the box to see smooth transitions in color and rotation.</p>
+  </div>
+
+  <hr>
+
+  <!-- ==================== Pop-up Effect ==================== -->
+  <div class="effects" id="pop-up">
+    <h2>Pop-up Effect</h2>
+    <div class="image-container">
+      <img src="utils\demo-img.jpg" alt="Demo Product">
+      <button class="popup-button">Add to Cart 🛒</button>
+    </div>
+    <p>Hover over the image to reveal the pop-up button!</p>
+  </div>
+</body>
+</html>

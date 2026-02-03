@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Design using Media Queries</title>
+  <style>
+    /* ==================== Base Styles ==================== */
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #0077b6;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background-color: white;
+      width: 30%;
+      border-radius: 10px;
+      box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #023e8a;
+      color: white;
+      padding: 10px;
+      font-size: 14px;
+    }
+
+    /* ==================== Media Queries ==================== */
+
+    /* For tablets (width ≤ 992px) */
+    @media (max-width: 992px) {
+      .card {
+        width: 45%;
+      }
+
+      header {
+        font-size: 1.2rem;
+      }
+    }
+
+    /* For mobile devices (width ≤ 600px) */
+    @media (max-width: 600px) {
+      body {
+        background-color: #e3f2fd; 
+      }
+
+      .container {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .card {
+        width: 90%;
+      }
+
+      header {
+        font-size: 1rem;
+        padding: 15px;
+      }
+
+      footer {
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Responsive Design Demo</h1>
+    <p>Resize the window to see how layout changes!</p>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <img src="" alt="Card 1">
+      <h3>HTML Section</h3>
+      <p>HTML provides the structure of web pages using semantic elements.</p>
+    </div>
+
+    <div class="card">
+      <img src="" alt="Card 2">
+      <h3>CSS Section</h3>
+      <p>CSS styles the webpage, controls colors, fonts, and layout.</p>
+    </div>
+
+    <div class="card">
+      <img src="" alt="Card 3">
+      <h3>JavaScript Section</h3>
+      <p>JavaScript adds interactivity and dynamism to web pages.</p>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Front-End Development Demo | Aditya Roy
+  </footer>
+</body>
+</html>

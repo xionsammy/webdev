@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Display Property Example</title>
+<style>
+div, span {
+  border: 1px solid gray;
+  margin: 5px;
+  padding: 10px;
+}
+
+.block {
+  display: block;
+  background-color: #a29bfe;
+}
+
+.inline {
+  display: inline;
+  background-color: #fd79a8;
+}
+
+.inline-block {
+  display: inline-block;
+  background-color: #55efc4;
+  width: 100px;
+  height: 50px;
+}
+
+.hidden {
+  display: none;
+}
+</style>
+</head>
+<body>
+  <div class="block">I am Block</div>
+  <span class="inline">Inline</span>
+  <span class="inline-block">Inline-Block</span>
+  <div class="hidden">You can’t see me!</div>
+</body>
+</html>
